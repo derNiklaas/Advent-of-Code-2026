@@ -4,8 +4,11 @@ import java.io.File
 import java.math.BigInteger
 import kotlin.experimental.ExperimentalTypeInference
 
-fun readFile(name: String, test: Boolean = false) =
-    File("src/${if (test) "test" else "main"}/resources/$name.txt").readLines()
+fun readFile(name: String, test: Boolean = false): List<String> {
+    val file = File("src/${if (test) "test" else "main"}/resources/$name.txt")
+    check(file.exists()) { "Missing input for $name" }
+    return file.readLines()
+}
 
 fun List<String>.trimEach() = map(String::trim)
 
