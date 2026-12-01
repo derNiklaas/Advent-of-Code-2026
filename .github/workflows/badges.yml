@@ -10,6 +10,8 @@ jobs:
   build:
     name: ⭐ Update badges 📅
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # needed to push the updated README
     if: startsWith(github.repository, 'derNiklaas') # don't run in forks
     steps:
       - uses: actions/checkout@v5
