@@ -25,5 +25,5 @@ class Day04 : AoCDay() {
 }
 
 fun main() {
-    repeat(1000) { Day04().execute() }
+    Day04().execute()
 }
