@@ -59,7 +59,7 @@ class Day06 : AoCDay() {
             val offset = firstPos - transform(local[firstID]!!)
             if (lamps.all { (id, pos) -> transform(local[id]!!) + offset == pos }) {
                 val location = transform(local[2026]!!) + offset
-                return "${location.x},${location.y}"
+                return location.toOutputString()
             }
         }
         error("No solution found")

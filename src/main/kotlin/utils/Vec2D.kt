@@ -36,11 +36,15 @@ data class Vec2D(val x: Int, val y: Int) {
         }
     }
 
+    fun toOutputString() = "$x,$y"
+
     operator fun plus(other: Vec2D) = Vec2D(x + other.x, y + other.y)
 
     operator fun minus(other: Vec2D) = Vec2D(x - other.x, y - other.y)
 
     operator fun times(times: Int) = Vec2D(x * times, y * times)
+
+    operator fun div(divisor: Int) = Vec2D(x / divisor, y / divisor)
 
     operator fun rangeTo(other: Vec2D) = Line(this, other)
 }
