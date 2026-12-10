@@ -60,7 +60,7 @@ object Pathfinding {
                 distance[nextNode] = totalCost
                 if (trackPath) previous[nextNode] = node
 
-                val heuristicValue = heuristic(node)
+                val heuristicValue = heuristic(nextNode)
                 check(heuristicValue >= 0) { "Heuristic value must be positive." }
                 queue.add(Triple(nextNode, totalCost, totalCost + heuristicValue))
             }

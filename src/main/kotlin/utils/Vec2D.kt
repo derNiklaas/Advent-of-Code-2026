@@ -10,6 +10,7 @@ data class Vec2D(val x: Int, val y: Int) {
         val LEFT = Vec2D(-1, 0)
         val RIGHT = Vec2D(1, 0)
         val DOWN = Vec2D(0, 1)
+        val CARDINAL_DIRECTIONS = listOf(UP, LEFT, RIGHT, DOWN)
     }
 
     /**
